@@ -1,0 +1,16 @@
+{
+  "name": "AKL Token List",
+  "timestamp": "2026-02-16T00:00:00+00:00",
+  "tokens": [
+    {
+      "chainId": 369,
+      "address": "0x64d95d4a3DC6E5003B484675fbE6eCD40db8FDaB",
+      "name": "AKL",
+      "symbol": "AKL",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/USERNAME/akl-tokenlist/main/logo.png"
+    }
+  ],
+  "version": { "major": 1, "minor": 0, "patch": 0 }
+}
+
